@@ -1,0 +1,13 @@
+Field,Value,Meaning,Source,Owner,Date
+N,600,Tasks per month,,,
+t0,12,Manual baseline minutes,,,
+q,0.8,Usable draft share,,,
+tr,3,Usable draft review minutes,,,
+tf,12,Rejected task total human minutes,,,
+W,4000,Labour hour valuation KZT,,,
+I,900000,Economic initial cost KZT,,,
+Icash,900000,Incremental cash initial cost KZT,,,
+F,80000,Monthly fixed cost KZT,,,
+v,100,Variable cost per incoming task KZT,,,
+r,0.5,Capacity realization share,,,
+months,6,Horizon months,,,

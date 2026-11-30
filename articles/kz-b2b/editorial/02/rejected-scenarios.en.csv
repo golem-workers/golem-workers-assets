@@ -1,0 +1,7 @@
+Situation,Where to start,Why no greater complexity is needed,Check or stop
+A manager needs a one-off draft reply to a supplier,Employee-operated chat,No mandatory automated flow,Check facts and terms; the employee sends it
+"A website supplies completed “BIN, phone, city” fields",Ordinary automation,The fields and route are known,Check the schema and duplicates; a valid BIN format does not prove that the company exists
+"Items, quantities and requested deadlines must be extracted from varied emails",Fixed AI workflow,"The uncertainty is in the text, not the order of steps",Check fields against quotations; refer ambiguities to a manager
+Shipment data conflicts; the cause must be investigated in approved sources,Restricted read-only agent,The next source depends on the discrepancy found,Show sources and contradictions; do not change the order
+"The task requires customer documents, but the processing environment has not been agreed",Pause the connection,A product name does not resolve access questions,Agree on the data or return to synthetic examples
+The connection failed after a CRM record was created,First reconcile the CRM state,A connection error does not prove that the record was not created,Find the record using the agreed identifier; do not blindly create a duplicate

@@ -1,0 +1,7 @@
+Check,What the person accepting the work must see,What to do if evidence is missing
+Our source input instead of a prepared demo,Approved test text and its corresponding draft,Do not apply the result of someone else’s example to our task
+Fields and supporting evidence,"15 units, Astana, 28 November; the missing year and unconfirmed delivery are explicitly flagged",Refine the template and repeat the check
+The full manual process,"It is clear who selected the email, started the work and saved the result",Do not count hidden employee actions as automated
+The actual output destination,The draft is actually found at the agreed test destination,Separate text generation from an integration that has not yet been verified
+Retries and a lost response,The provider shows how to establish whether the draft has already been saved,Retain manual reconciliation; do not promise safe repeat creation
+Both languages and handover to a person,"Separate RU/KK examples, mixed-language text and clear behaviour when meaning is ambiguous",Identify the missing check and who is responsible for it

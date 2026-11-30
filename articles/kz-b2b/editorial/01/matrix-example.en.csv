@@ -1,0 +1,4 @@
+Process,Eligibility: owner,Eligibility: data,Eligibility: review,Eligibility: containment,Recurrence 0–2,Manual effort 0–2,Inputs 0–2,Verifiability 0–2,Consequences 0–2,Team 0–2,Total 0–12,Evidence for scores / next step
+Email → draft request without prices,yes,yes,yes,yes,2,2,2,2,2,2,12,SYNTHETIC EXAMPLE. 120 emails/month; 12 minutes/email; authorized input; no sending permission.
+Search in internal instructions,yes,yes,yes,yes,2,1,1,1,2,2,9,SYNTHETIC EXAMPLE. Version checks and lengthy expert review are needed.
+Discount and automatic quotation sending,yes,yes,yes,no,,,,,,,,NOT ELIGIBLE: authority has not been agreed. First isolate the draft step and score it afresh.
