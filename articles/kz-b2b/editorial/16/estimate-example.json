@@ -1,0 +1,53 @@
+{
+  "synthetic": true,
+  "rateKZT": 15000,
+  "rows": [
+    {
+      "id": "environment",
+      "a": 12,
+      "b": 4
+    },
+    {
+      "id": "adapter",
+      "a": 16,
+      "b": 8
+    },
+    {
+      "id": "rules",
+      "a": 8,
+      "b": 8
+    },
+    {
+      "id": "regression",
+      "a": 10,
+      "b": 10
+    },
+    {
+      "id": "handover",
+      "a": 6,
+      "b": 6
+    }
+  ],
+  "oneTimeRightsBKZT": 30000,
+  "monthlyFeeDeltaBKZT": 20000,
+  "taxBasis": "all illustrative amounts before applicable taxes;no conversion",
+  "scope": "same draft output;no sending,no ERP write,no live integration",
+  "components": [
+    {
+      "component": "file-reader",
+      "version": "synthetic-v1",
+      "licence": "hypothetical permission;must replace",
+      "compatibility": "agreed export only",
+      "evidence": "synthetic record;not a real test",
+      "expectedDecision": "clarify"
+    },
+    {
+      "component": "live-ERP-adapter",
+      "version": "",
+      "licence": "",
+      "compatibility": "",
+      "evidence": "",
+      "expectedDecision": "clarify"
+    }
+  ]
+}

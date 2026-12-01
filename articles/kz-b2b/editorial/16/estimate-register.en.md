@@ -8,16 +8,16 @@ Output; prohibited actions; component/version; licence/owner/term; compatibility
 
 ## Examples
 
-Example1:file reading from a permitted export, hypothetical synthetic-v1. Rights and compatibility are merely declared:clarify until a real record exists. Example2:live-ERP-adapter without version,licence or evidence:clarify,not ready and not zero-cost unknown work.
+1. A reader for a permitted export, labelled synthetic-v1. The supplier declares rights and compatibility but supplies no test record. Hold for clarification.
+2. A proposed live ERP adapter has no version, licence or test evidence. Do not mark it ready or budget the unknown work at zero.
 
-## KZT
+## Calculation in KZT
 
-A:52h ×15000 =780000KZT. B:36h ×15000 +30000 =570000KZT. Setup difference210000KZT. At Bmonthlyfee delta20000KZT:advantage after6months90000KZT;after12months Bcosts30000KZTmore. Common costs cancelled from comparison,not zero. Not fullTCO/ROI or observed savings.
+A: 52 hours × KZT 15,000 = KZT 780,000. B: 36 hours × KZT 15,000 + KZT 30,000 = KZT 570,000. B starts KZT 210,000 cheaper. If its monthly fee is KZT 20,000 higher, its advantage falls to KZT 90,000 after six months. At twelve months B costs KZT 30,000 more. Costs common to both options cancel out of the comparison; they are not zero. This is neither a total cost of ownership calculation nor a measured saving.
 
 ## Check
 
-Run python3 estimate_fixture.py beside estimate-example.json. Only arithmetic and declared fields are checked;not evidence authenticity,code,languages,LLM or integration.
-
+Download the [script](estimate_fixture.py) and [sample data](estimate-example.json) into the same folder and run `python3 estimate_fixture.py`. It checks arithmetic and whether declared fields are filled in. It cannot authenticate evidence or test a live integration.
 
 ## Reconcile the revised quotation before approving payment
 
