@@ -1,0 +1,9 @@
+﻿Sign-off field,Worked control,Your result
+"Report, ERP build and owner",Record exact report and build; owner confirms reservation definition,
+Entity / item / unit,T1 / F-17 / pieces,
+As-of time and filters,2026-12-02 09:00 +05:00; ALA and KSK only,
+ALA: physical / reserved / free,30 / 22 / 8,
+KSK: physical / reserved / free,20 / 2 / 18,
+Request for 12 pieces from ALA,Do not confirm: short by 4 pieces,
+"Variance, owner and retest",Attach both rows; do not change ERP; retest against one snapshot,
+Acceptance boundary,Read approved report only. Who signed and when is retest due?,
