@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "key": "kz-b2b-issue-42:2026-12-03:18",
+  "topicNumber": "18",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "peredacha-ii-agenta-ot-podryadchika",
+      "title": "Сервер ваш, подписка подрядчика: как принять ИИ-агента",
+      "h1": "Сервер ваш, подписка подрядчика: как принять ИИ-агента",
+      "description": "Как принять ИИ-агента у подрядчика: проверить сервер, оплату модели и восстановление инструкций. Учебный пример ТОО в Алматы и лист передачи.",
+      "intent": "Кому доступны сервер и расчёты за модель после смены исполнителя?",
+      "primaryKeyword": "передача ИИ-агента от подрядчика",
+      "canonical": "https://golemworkers.com/articles/peredacha-ii-agenta-ot-podryadchika",
+      "bodySha256": "4277c376a40589c12aca98454e7c75278f6246a0401c2c42b310b3117d025c6e"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "zhi-agentti-merdigerden-qabyldau",
+      "title": "Сервер өзіңіздікі, жазылым мердігердікі: ЖИ-агентті қалай қабылдайсыз?",
+      "h1": "Сервер өзіңіздікі, жазылым мердігердікі: ЖИ-агентті қалай қабылдайсыз?",
+      "description": "Сервер ЖШС-нікі, модель ақысын мердігер төлейді. Агентті қабылдарда нені сынау керек? Алматыдағы шартты мысал мен тексеру парағы.",
+      "intent": "Мердігер кеткенде жүйені кім жүргізе алады?",
+      "primaryKeyword": "ЖИ-агентті мердігерден қабылдау",
+      "canonical": "https://golemworkers.com/articles/zhi-agentti-merdigerden-qabyldau",
+      "bodySha256": "5ddc37b880854d097fd357fa5768e6d1db5063233aa91bdf7093f87a8734e382"
+    },
+    "en": {
+      "language": "en",
+      "slug": "ai-vendor-exit-handover-checklist",
+      "title": "Your server, their AI subscription: a handover test",
+      "h1": "Your server, their AI subscription: a handover test",
+      "description": "Rehearse an AI supplier exit without disconnecting the live server. An Almaty LLP example and a handover sheet separate access, model billing and recovery.",
+      "intent": "Can a substitute operate the service without the outgoing supplier?",
+      "primaryKeyword": "AI vendor exit handover checklist",
+      "canonical": "https://golemworkers.com/articles/ai-vendor-exit-handover-checklist",
+      "bodySha256": "49f16af4461b87a738fc82b67b038fae82d4d7808d747398fafeb076dadf8403"
+    }
+  }
+}
