@@ -1,0 +1,5 @@
+﻿Resource,Payer,Access owner,Tester,Evidence,Result
+Server console,LLP,Company administrator,Duty IT operator,Independent sign-in with own identity,Pass
+Instruction archive,LLP,Process owner,Sales deputy,Restored instruction; no date promised,Pass
+Model project,Supplier,Supplier administrator,Company finance lead,"Charge on supplier project, not company project",Fail
+Your resource,,,,,
