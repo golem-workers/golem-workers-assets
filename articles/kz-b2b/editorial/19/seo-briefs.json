@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-04",
+  "key": "kz-b2b-issue-42:2026-12-04:19",
+  "topicNumber": "19",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "universalnyy-ii-agent-tri-zadachi-torgovli",
+      "title": "Один ИИ-агент для трёх задач: что проверить на заявке покупателя",
+      "h1": "Один ИИ-агент для трёх задач: что проверить на заявке покупателя",
+      "description": "Как проверить универсального ИИ-агента на заявке из Алматы: карточка, записка складу и письмо покупателю. Два файла, контрольная замена и лист приёмки.",
+      "intent": "Руководитель продаж проверяет три разных результата до подключения ERP.",
+      "primaryKeyword": "универсальный ИИ-агент",
+      "canonical": "https://golemworkers.com/articles/universalnyy-ii-agent-tri-zadachi-torgovli",
+      "bodySha256": "d5e0fb915a6b208c8b13f939382ac947d706cb0c54b1517fd8b6c3218c1b17b5"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "ambebap-zhi-agentin-sauda-boliminde-synau",
+      "title": "Бір ЖИ-агентке үш тапсырма: сауда бөлімінде оны қалай сынайды?",
+      "h1": "Бір ЖИ-агентке үш тапсырма: сауда бөлімінде оны қалай сынайды?",
+      "description": "Әмбебап ЖИ-агентті Алматы қоймасына түскен бір сұраумен сынаңыз: карточка, қоймашыға жазба және хат жобасы. CSV тексеру парағы берілген.",
+      "intent": "Сату бөлімінің басшысы ERP жүйесіне қосылмай тұрып үш нәтижені салыстырады.",
+      "primaryKeyword": "әмбебап ЖИ-агент",
+      "canonical": "https://golemworkers.com/articles/ambebap-zhi-agentin-sauda-boliminde-synau",
+      "bodySha256": "798ee72503d1c23ed99edbd3b668dd9f26e9cf927bc249b84834a85ab29f8171"
+    },
+    "en": {
+      "language": "en",
+      "slug": "general-purpose-ai-agent-trade-desk-test",
+      "title": "One AI agent, three jobs: a trade desk’s acceptance test",
+      "h1": "One AI agent, three jobs: a trade desk’s acceptance test",
+      "description": "Test a general-purpose AI agent on one Almaty stock enquiry. Compare intake, warehouse and customer outputs, then replay a stale file using the acceptance sheet.",
+      "intent": "A trade desk manager wants to verify three jobs without granting ERP access.",
+      "primaryKeyword": "general-purpose AI agent",
+      "canonical": "https://golemworkers.com/articles/general-purpose-ai-agent-trade-desk-test",
+      "bodySha256": "e2880acea87a932c921aa05daa48d12d3dd96ef29e8c745103aaa5da343dbf5a"
+    }
+  }
+}
