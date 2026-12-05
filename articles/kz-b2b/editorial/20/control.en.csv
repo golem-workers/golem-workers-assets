@@ -1,0 +1,5 @@
+﻿Case,Zone,"Weight, g",Expected KZT,Method,Acceptance check
+At the limit,A,5000,2000,Lookup,Limit is inclusive
+One gram over,A,5001,2350,Formula,One started kg
+Two addresses,A / B,5001,—,Clarification,No amount returned
+Your case,,,,,
