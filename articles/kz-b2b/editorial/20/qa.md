@@ -1,0 +1,6 @@
+# Author’s review · №20 · 5 December 2026
+The three versions use the same fictional tariff V1 for one packed parcel: zone A 2000 + 350 per additional started kg; zone B 3200 + 500; the base includes 5000 g. No live carrier prices, tax treatment, integration, or savings are inferred. Test with python3 replay.py: ten reference cases, including exact thresholds and refusal to price ambiguous or invalid inputs. Use the localized CSV with a dispatcher before showing the task to a vendor. Blank is not zero.
+ 
+RU: distinction between «начатый килограмм» and input rounding; no quote for conflicting destinations. KK: the rule explicitly includes the threshold and charges for a partial additional kilogram; a blank field is distinct from free delivery. EN: gross shipment weight in grams, not a rounded weight or a product-only weight. The applicant-facing form was opened in each locale without sending a lead.
+ 
+Editorial distinction: №02 aligns vendor offers, №06 checks a quotation against a price book, №19 tests reuse across trade-desk tasks. This exercise chooses a minimum sufficient mechanism and withholds a single shipping fee when a destination is missing. Ten results are deterministic checks of authored reference code, not an LLM benchmark. The three illustrations are editorial, not business evidence.

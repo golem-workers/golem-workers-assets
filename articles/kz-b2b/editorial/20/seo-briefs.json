@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "key": "kz-b2b-issue-42:2026-12-05:20",
+  "topicNumber": "20",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "raschet-stoimosti-dostavki-formula-ili-ii",
+      "title": "Расчёт стоимости доставки: где нужен ИИ, а где хватит формулы",
+      "h1": "Расчёт стоимости доставки: где нужен ИИ, а где хватит формулы",
+      "description": "Как отделить поиск тарифа от расчёта стоимости доставки и переписки об адресе. Пример в тенге, проверка границы веса и лист приёмки.",
+      "intent": "Руководитель доставки выбирает, какие операции автоматизировать без модели.",
+      "primaryKeyword": "расчёт стоимости доставки",
+      "canonical": "https://golemworkers.com/articles/raschet-stoimosti-dostavki-formula-ili-ii",
+      "bodySha256": "457edd77bdf0e8a0b1ac4a46d0bad3f66e46abfd39188f09958e52497a29665a"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "zhetkizu-qunyn-esepteu-formula-nemese-zhi",
+      "title": "Жеткізу құнын есептеу: қай кезде формула жеткілікті?",
+      "h1": "Жеткізу құнын есептеу: қай кезде формула жеткілікті?",
+      "description": "Жеткізу ақысын анықтауда тариф кестесі қашан жеткілікті? Алматыға арналған шартты мысал, салмақ шегін тексеру және екі мекенжайды нақтылау парағы.",
+      "intent": "Диспетчерге тарифті таңдауды, есептеуді және мекенжайды нақтылауды ажырату керек.",
+      "primaryKeyword": "жеткізу құнын есептеу",
+      "canonical": "https://golemworkers.com/articles/zhetkizu-qunyn-esepteu-formula-nemese-zhi",
+      "bodySha256": "17378f784ed63d49fc1513f88f3ccb95794bc65633afd872faf98cc806b15da3"
+    },
+    "en": {
+      "language": "en",
+      "slug": "delivery-fee-calculation-script-or-ai",
+      "title": "Delivery fee calculation: when a rate card beats an AI agent",
+      "h1": "Delivery fee calculation: when a rate card beats an AI agent",
+      "description": "Test a delivery rate card in KZT at 5,000 and 5,001 grams. See when lookup or a fixed formula is enough and when a buyer must clarify the address.",
+      "intent": "An operations lead deciding whether a delivery enquiry needs search, a script or an AI assistant.",
+      "primaryKeyword": "delivery fee calculation",
+      "canonical": "https://golemworkers.com/articles/delivery-fee-calculation-script-or-ai",
+      "bodySha256": "577594380b1824d6a65137d6df3f19ecaf4c2a51929cec2a8d833460ee12a8aa"
+    }
+  }
+}
