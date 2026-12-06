@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-06",
+  "key": "kz-b2b-issue-42:2126-12-06:21",
+  "topicNumber": "21",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "lichnaya-pamyat-ii-obshchaya-pamyatka-otdela",
+      "title": "Личная память ИИ: что из заметки можно передать отделу",
+      "h1": "Личная память ИИ: что из заметки можно передать отделу",
+      "description": "Как передать команде полезное правило, не открывая личную память ИИ. Тест для двух сотрудников: согласование выдержки, поиск источника и отзыв памятки.",
+      "intent": "Начальник отдела решает, как переносить проверенное правило без публикации личной переписки.",
+      "primaryKeyword": "личная память ИИ",
+      "canonical": "https://golemworkers.com/articles/lichnaya-pamyat-ii-obshchaya-pamyatka-otdela",
+      "bodySha256": "d72f6f992dc7b6b42b1787dbaffb0f8b567db81eded247bb9607e1c3db943eb8"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "zhi-komekshisinin-zhady-ortaq-nusqau",
+      "title": "ЖИ көмекшісінің жады: жеке жазбадан бөлімге не беруге болады?",
+      "h1": "ЖИ көмекшісінің жады: жеке жазбадан бөлімге не беруге болады?",
+      "description": "Жеке жазбаның қай бөлігін бөлімге беруге болады? Екі қызметкерге арналған сынақ: үзіндіні бекіту, дереккөзді көрсету және нұсқаудың күшін жою.",
+      "intent": "Бөлім басшысы жеке әңгімеден жұмыс тәртібін ғана бөлісуді тексергісі келеді.",
+      "primaryKeyword": "ЖИ көмекшісінің жады",
+      "canonical": "https://golemworkers.com/articles/zhi-komekshisinin-zhady-ortaq-nusqau",
+      "bodySha256": "8fcaf04cafa4d68b6fef43b0217e8f606b0a111f567a73c79b6b5b880413998a"
+    },
+    "en": {
+      "language": "en",
+      "slug": "personal-ai-memory-shared-team-knowledge-test",
+      "title": "Personal AI memory: share the rule, not the conversation",
+      "h1": "Personal AI memory: share the rule, not the conversation",
+      "description": "Share an approved rule without sharing a private chat. A two-person test for personal AI memory, team knowledge and a withdrawn instruction.",
+      "intent": "An operations lead needs a repeatable way to promote and withdraw guidance without exposing private notes.",
+      "primaryKeyword": "personal AI memory",
+      "canonical": "https://golemworkers.com/articles/personal-ai-memory-shared-team-knowledge-test",
+      "bodySha256": "07b87b34d1592b50db1178299a78c3823e55b4204e76f671f9d69198fc2c804a"
+    }
+  }
+}
