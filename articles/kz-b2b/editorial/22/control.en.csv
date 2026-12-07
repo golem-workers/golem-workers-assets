@@ -1,0 +1,5 @@
+﻿Attempt,Key,Cartons,Event,Total postings,Decision
+1,AL-41,12,Receipt lost,1,Check the register
+2,AL-41,12,Unchanged retry,1,Return original reference
+3,AL-41,14,Changed quantity,1,Stop for review
+Your case,,,,,

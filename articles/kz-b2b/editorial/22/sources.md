@@ -1,0 +1,4 @@
+- [AWS Builders’ Library: Making retries safe with idempotent APIs](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/): caller-supplied request identifiers, retries after an ambiguous response, same identifier with different intent. Design reference, not an AX feature claim.
+- [Microsoft: Prepare your solution for go-live](https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/prepare-go-live-checklist): sign-off, cutover and support readiness.
+- [Microsoft: Testing strategy](https://learn.microsoft.com/en-us/dynamics365/guidance/implementation-guide/testing-strategy): test objectives and business acceptance. Guidance for Dynamics 365, not proof about an older AX installation.
+- AL-41 is a fictional example. replay.py checks the editorial reference outcomes only, not a service, AI model or connector. Sources checked 2026-12-07.
