@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "key": "kz-b2b-issue-42:2026-12-07:22",
+  "topicNumber": "22",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "zapusk-integratsii-erp-povtor-nakladnoy",
+      "title": "Запуск интеграции ERP: что доказывает повтор одной накладной",
+      "h1": "Запуск интеграции ERP: что доказывает повтор одной накладной",
+      "description": "Что предъявить до запуска интеграции ERP: потерянный ответ, повтор накладной и право начальника смены остановить запись. Пример и лист приёмки.",
+      "intent": "Руководитель склада решает, разрешать ли первую запись в рабочей ERP.",
+      "primaryKeyword": "запуск интеграции ERP",
+      "canonical": "https://golemworkers.com/articles/zapusk-integratsii-erp-povtor-nakladnoy",
+      "bodySha256": "027c8776b8178c8ce3e71d20207ef88f7b009eed45617dc960f888e5035e489c"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "erp-zhuyesin-iske-qosu-zhukquzhat-synagy",
+      "title": "ERP жүйесін іске қосу: бір жүкқұжатты қайта жіберу сынағы",
+      "h1": "ERP жүйесін іске қосу: бір жүкқұжатты қайта жіберу сынағы",
+      "description": "ERP жүйесін іске қосу алдында бір жүкқұжатты үш рет жіберіп көріңіз. Қайта жіберу, өзгерген сан және жұмысты тоқтататын жауапты адам туралы сынақ.",
+      "intent": "Қойма басшысы жұмыс жүйесіне алғашқы жазбаны енгізуге рұқсат беру үшін қандай дәлел керегін іздейді.",
+      "primaryKeyword": "ERP жүйесін іске қосу",
+      "canonical": "https://golemworkers.com/articles/erp-zhuyesin-iske-qosu-zhukquzhat-synagy",
+      "bodySha256": "00740ae319eb1371d627f0286d839e4f1408f2e4eb630cb823413c4e433d99a0"
+    },
+    "en": {
+      "language": "en",
+      "slug": "erp-go-live-checklist-delivery-note-retry",
+      "title": "An ERP go-live checklist that starts with one missing receipt",
+      "h1": "An ERP go-live checklist that starts with one missing receipt",
+      "description": "An ERP go-live checklist for a warehouse lead: replay a lost delivery-note receipt, detect a changed quantity and decide who can stop the first live run.",
+      "intent": "A distribution manager needs an evidence-based decision before allowing the first live posting.",
+      "primaryKeyword": "ERP go-live checklist",
+      "canonical": "https://golemworkers.com/articles/erp-go-live-checklist-delivery-note-retry",
+      "bodySha256": "baa68805208faba450887b4b06def5137d0fec54b91bfa64e316a7a85f89e7d6"
+    }
+  }
+}
