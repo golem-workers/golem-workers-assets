@@ -1,0 +1,5 @@
+﻿Cutoff,Posting IDs,"Amount, KZT",Meaning,Fits 18:00 slide?,Action
+17:59,S1 S2,1200000,Before returns,No,Reject gross figure
+18:00,S1 S2 R1,1130000,Includes first return,Yes,Label time and source
+18:01,S1 S2 R1 R2,1090000,Includes second return,No,Show separately
+Your cutoff,,,,,
