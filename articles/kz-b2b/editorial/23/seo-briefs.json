@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-08",
+  "key": "kz-b2b-issue-42:2026-12-08:23",
+  "topicNumber": "23",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "sverka-otcheta-prodazh-tsifra-na-slayde",
+      "title": "Сверка отчёта продаж: какую цифру оставить на слайде",
+      "h1": "Сверка отчёта продаж: какую цифру оставить на слайде",
+      "description": "Сверка отчёта продаж перед планёркой: четыре строки в тенге, возврат на границе периода и решение, какую сумму оставить на слайде.",
+      "intent": "Руководитель продаж проверяет, можно ли показывать директору сумму за неделю.",
+      "primaryKeyword": "сверка отчёта продаж",
+      "canonical": "https://golemworkers.com/articles/sverka-otcheta-prodazh-tsifra-na-slayde",
+      "bodySha256": "c10155ae4d2b7ada4ffe9696a017d64e57520a3f7ac1b564d0c20c5ed1aa5301"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "satu-esebin-tekseru-slaidtagy-soma",
+      "title": "Сату есебін тексеру: слайдқа қай соманы шығарамыз?",
+      "h1": "Сату есебін тексеру: слайдқа қай соманы шығарамыз?",
+      "description": "Сату есебін тексеру мысалы: төрт жазба бойынша қайтарымды есепке алып, дүйсенбідегі жиналысқа қай соманы шығару керегін анықтаңыз.",
+      "intent": "Сату бөлімінің басшысы слайдтағы соманы тізіммен салыстырып, есептің шекті уақытын көрсеткісі келеді.",
+      "primaryKeyword": "сату есебін тексеру",
+      "canonical": "https://golemworkers.com/articles/satu-esebin-tekseru-slaidtagy-soma",
+      "bodySha256": "11db17f9ad49971a954b822915041c34db4d413aaba9738c26d98dbf1543c73d"
+    },
+    "en": {
+      "language": "en",
+      "slug": "sales-report-reconciliation-slide-cutoff",
+      "title": "Sales report reconciliation: which number goes on the slide?",
+      "h1": "Sales report reconciliation: which number goes on the slide?",
+      "description": "Sales report reconciliation for a Monday briefing: trace a slide total to four KZT postings and decide which return belongs in the Friday figure.",
+      "intent": "Sales operations needs to approve or hold one dated number before the weekly trading meeting.",
+      "primaryKeyword": "sales report reconciliation",
+      "canonical": "https://golemworkers.com/articles/sales-report-reconciliation-slide-cutoff",
+      "bodySha256": "1956990eb4fcd35900109ff4912e8187b52794ec2444831c90ebc57c33700d49"
+    }
+  }
+}
