@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-09",
+  "key": "kz-b2b-issue-42:2026-12-09:24",
+  "topicNumber": "24",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "golosovaya-zametka-v-crm-proverka-posle-vstrechi",
+      "title": "Голосовая заметка в CRM: кого на самом деле просили позвонить?",
+      "h1": "Голосовая заметка в CRM: кого на самом деле просили позвонить?",
+      "description": "Голосовая заметка в CRM после встречи: на учебной записи проверьте действие, количество и статус сделки. Аудио, расшифровка и лист приёмки.",
+      "intent": "Руководитель продаж проверяет, что из диктовки менеджера допустимо перенести в CRM.",
+      "primaryKeyword": "голосовая заметка в CRM",
+      "canonical": "https://golemworkers.com/articles/golosovaya-zametka-v-crm-proverka-posle-vstrechi",
+      "bodySha256": "5155c1988ca7d7c97b3fddc8e89c9fc00a8d2b7d4780af4e84b9f5b9b212ff9d"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "dauystyq-zhazbadan-crm-kartochkasyna",
+      "title": "Дауыстық жазбадан CRM карточкасына: қоңырауды кім шалуы керек?",
+      "h1": "Дауыстық жазбадан CRM карточкасына: қоңырауды кім шалуы керек?",
+      "description": "Кездесуден кейінгі дауыстық жазбадан CRM карточкасына қандай мәліметті көшіруге болады? Аудиомысал, үш өріс және тексеру парағы.",
+      "intent": "Сату басшысы кездесуден кейін менеджер айтқан мәліметтерді CRM жүйесіне енгізу тәртібін іздейді.",
+      "primaryKeyword": "дауыстық жазбадан CRM карточкасына",
+      "canonical": "https://golemworkers.com/articles/dauystyq-zhazbadan-crm-kartochkasyna",
+      "bodySha256": "b60b6fde96ea8ccdef83e5f094a4121812a8a04bf58b10db13d243d748081e2e"
+    },
+    "en": {
+      "language": "en",
+      "slug": "voice-notes-to-crm-check-meeting-fields",
+      "title": "Voice notes to CRM: was Friday a call or a contact?",
+      "h1": "Voice notes to CRM: was Friday a call or a contact?",
+      "description": "Moving voice notes to CRM? Replay a sales memo and check three fields before accepting a follow-up, quantity or deal stage. Audio and review sheet included.",
+      "intent": "A sales operations lead needs a field-by-field release rule for a rep’s post-meeting voice memo.",
+      "primaryKeyword": "voice notes to CRM",
+      "canonical": "https://golemworkers.com/articles/voice-notes-to-crm-check-meeting-fields",
+      "bodySha256": "9a80f7ca1c6bbf26745553e013e8fdfc4e4f58d9ff774de5ca08d333e0d8ea12"
+    }
+  }
+}
