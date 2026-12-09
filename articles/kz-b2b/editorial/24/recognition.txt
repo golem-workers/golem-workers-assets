@@ -1,0 +1,2 @@
+frame:45   pts:92160   pts_time:5.76
+lavfi.asr.text=paula on friday they are there is not confirmed they ask for fifteen boxes
