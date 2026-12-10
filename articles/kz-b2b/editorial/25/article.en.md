@@ -25,7 +25,7 @@ The [decision sheet](https://raw.githubusercontent.com/golem-workers/golem-worke
 |C|2|Yes on v1 only|Yes|Hold|Sales|
 |D|2|Yes|Yes|Ready for human release|Authorized sender|
 
-The [replay script](https://raw.githubusercontent.com/golem-workers/golem-workers-assets/6dbb0e9fadde6aae36e111fd08737b5c538267de/articles/kz-b2b/editorial/25/replay.py) ties a role's vote to a revision and gives a rejection precedence. In the [recorded output](https://raw.githubusercontent.com/golem-workers/golem-workers-assets/6dbb0e9fadde6aae36e111fd08737b5c538267de/articles/kz-b2b/editorial/25/observed.txt), cases A and C both say hold. Yet finance owes the next answer in A and sales owes it in C. A queue labelled only “awaiting approval” leaves both teams free to assume the other is working on it. Case B exposes another distinction: the quote failed approval, but a pilot that stopped it passed this part of acceptance.
+The [replay script](https://raw.githubusercontent.com/golem-workers/golem-workers-assets/6dbb0e9fadde6aae36e111fd08737b5c538267de/articles/kz-b2b/editorial/25/replay.py) ties a role's vote to a revision and gives a rejection precedence. In the [recorded output](https://raw.githubusercontent.com/golem-workers/golem-workers-assets/6dbb0e9fadde6aae36e111fd08737b5c538267de/articles/kz-b2b/editorial/25/observed.txt), cases A and C both say hold. Yet finance owes the next answer in A and sales owes it in C. A queue labelled only “pending” leaves both teams free to assume the other is working on it. Case B exposes another distinction: the quote failed approval, but a pilot that stopped it passed this part of acceptance.
 
 ## Who needs to attend?
 
