@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "key": "kz-b2b-issue-42:2026-12-10:25",
+  "topicNumber": "25",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "kto-prinimaet-pilot-spor-o-skidke",
+      "title": "Приёмка пилота: кто решает спор о скидке в КП?",
+      "h1": "Приёмка пилота: кто решает спор о скидке в КП?",
+      "description": "Продажи согласовали скидку, финансы против. На двух версиях КП проверьте, кто вправе принять пилот и почему одобрение документа не равно разрешению на отправку.",
+      "intent": "Назначить владельца решения и проверить его полномочия на спорной скидке.",
+      "primaryKeyword": "приёмка пилота",
+      "canonical": "https://golemworkers.com/articles/kto-prinimaet-pilot-spor-o-skidke",
+      "bodySha256": "ff9c2140eba15277e2884a57b4282622c6ff97438baf577dbdbe6ff1fdd1aa67"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "pilotty-kim-qabyldaidy-zhenildikti-kelisu",
+      "title": "Пилотты қабылдау: жеңілдікке қатысты дауды кім шешеді?",
+      "h1": "Пилотты қабылдау: жеңілдікке қатысты дауды кім шешеді?",
+      "description": "Сату бөлімі жеңілдікке келісті, қаржы бөлімі қарсы. Ұсыныстың екі нұсқасы арқылы пилотты кім қабылдайтынын және клиентке кім жіберетінін ажыратыңыз.",
+      "intent": "Жеңілдікке қатысты пікір қайшылығын шешетін адамды анықтау және өкілеттігін тексеру.",
+      "primaryKeyword": "пилотты қабылдау",
+      "canonical": "https://golemworkers.com/articles/pilotty-kim-qabyldaidy-zhenildikti-kelisu",
+      "bodySha256": "22ee4ea664987030abe6fc08d9fd283f1b4ae6608e8aa60a5fd21de431da15e4"
+    },
+    "en": {
+      "language": "en",
+      "slug": "pilot-sign-off-roles-disputed-discount",
+      "title": "Pilot sign-off: who decides when sales and finance disagree?",
+      "h1": "Pilot sign-off: who decides when sales and finance disagree?",
+      "description": "Sales approved a discount that finance rejected. Use two quote revisions to test who can accept the AI pilot without authorizing the quote to go to a buyer.",
+      "intent": "Assign decision rights and test them on a disputed discount before accepting the pilot.",
+      "primaryKeyword": "pilot sign-off",
+      "canonical": "https://golemworkers.com/articles/pilot-sign-off-roles-disputed-discount",
+      "bodySha256": "b6b3b9db8a73d5c916b61014ec867ff7d61b4af04cb6671bdcbe328a5740840d"
+    }
+  }
+}
