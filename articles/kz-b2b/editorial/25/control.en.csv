@@ -1,0 +1,6 @@
+﻿Case,Revision,Sales,Finance,Decision,Next owner
+A,1,"Yes, twice",No response,Hold,Finance
+B,1,Yes,Rejected,Revise,Quote author
+C,2,Yes on v1 only,Yes,Hold,Sales
+D,2,Yes,Yes,Ready for human release,Authorized sender
+,,,,,

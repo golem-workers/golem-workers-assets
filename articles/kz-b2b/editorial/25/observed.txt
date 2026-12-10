@@ -1,0 +1,4 @@
+A | 1 | hold
+B | 1 | revise
+C | 2 | hold
+D | 2 | ready for human release
