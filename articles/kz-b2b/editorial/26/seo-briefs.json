@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-12",
+  "key": "kz-b2b-issue-42:2026-12-12:26",
+  "topicNumber": "26",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "slug": "dve-ceny-na-artikul-proverka-praisa",
+      "h1": "Две цены на один товар: какую строку прайса брать в КП?",
+      "title": "Две цены на один товар: какую строку прайса брать в КП?",
+      "description": "Как выбрать строку прайса для КП, если периоды пересекаются. Четыре даты, расчёт в тенге и лист проверки для отдела продаж.",
+      "intent": "Менеджер проверяет, можно ли поставить сумму в КП, а не как оформить счёт.",
+      "primaryKeyword": "цена на дату отгрузки",
+      "canonical": "https://golemworkers.com/articles/dve-ceny-na-artikul-proverka-praisa",
+      "bodySha256": "120e13d5bbdf4e03f90f724d70b5a72160d29bf18e52a7c89313d921bd3ece4d"
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "slug": "bir-tauardyn-eki-bagasy-usynysty-tekseru",
+      "h1": "Бір тауардың екі бағасы бар: коммерциялық ұсынысқа қайсысын жазамыз?",
+      "title": "Бір тауардың екі бағасы бар: коммерциялық ұсынысқа қайсысын жазамыз?",
+      "description": "Бір артикулға екі баға қатар жараса, ұсынысқа қайсысын жазуға болады? Төрт күнге арналған есеп пен тексеру парағы.",
+      "intent": "Сату менеджері ұсынысқа сома енгізуге болатынын тексереді; мемлекеттік сатып алу ережесі емес.",
+      "primaryKeyword": "жөнелту күніндегі баға",
+      "canonical": "https://golemworkers.com/articles/bir-tauardyn-eki-bagasy-usynysty-tekseru",
+      "bodySha256": "1155c8a7bfb0f85dcadc519d7a33dfa26586d5fafc6fdf11f958ee752047c5f4"
+    },
+    "en": {
+      "language": "en",
+      "slug": "overlapping-price-list-dates-sales-quote",
+      "h1": "Two prices for one SKU: which line belongs on the quote?",
+      "title": "Two prices for one SKU: which line belongs on the quote?",
+      "description": "Test whether a sales quote has exactly one applicable price. A four-date worksheet exposes a KZT 14,400 conflict without guessing which row wins.",
+      "intent": "Sales operations wants a reproducible eligibility test, not a quotation template.",
+      "primaryKeyword": "overlapping price list dates",
+      "canonical": "https://golemworkers.com/articles/overlapping-price-list-dates-sales-quote",
+      "bodySha256": "d5b9fac24a4a86bc4b62bccc740e7920332901a1e6127a11025d6b48f4e4d21c"
+    }
+  },
+  "translationGroup": "kz-b2b-price-overlap-20261212",
+  "status": "editorial draft; proposed canonical URLs, not published"
+}

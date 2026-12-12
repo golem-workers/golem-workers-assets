@@ -1,0 +1,5 @@
+2026-12-14 ('A',) 216000
+2026-12-15 ('A', 'B') HOLD
+2026-12-16 ('B',) 230400
+2027-01-01 () HOLD
+corrected schedule: B / 230400; disputed difference: 14400 KZT
