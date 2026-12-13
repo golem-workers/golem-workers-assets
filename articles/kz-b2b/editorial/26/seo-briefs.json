@@ -12,7 +12,7 @@
       "intent": "Менеджер проверяет, можно ли поставить сумму в КП, а не как оформить счёт.",
       "primaryKeyword": "цена на дату отгрузки",
       "canonical": "https://golemworkers.com/articles/dve-ceny-na-artikul-proverka-praisa",
-      "bodySha256": "120e13d5bbdf4e03f90f724d70b5a72160d29bf18e52a7c89313d921bd3ece4d"
+      "bodySha256": "7623d13d8a3df487f65ffeb9093b16b2e4eb12c98969b2e1052cab0ead7651f7"
     },
     "kk": {
       "language": "kk-KZ",
@@ -23,7 +23,7 @@
       "intent": "Сату менеджері ұсынысқа сома енгізуге болатынын тексереді; мемлекеттік сатып алу ережесі емес.",
       "primaryKeyword": "жөнелту күніндегі баға",
       "canonical": "https://golemworkers.com/articles/bir-tauardyn-eki-bagasy-usynysty-tekseru",
-      "bodySha256": "1155c8a7bfb0f85dcadc519d7a33dfa26586d5fafc6fdf11f958ee752047c5f4"
+      "bodySha256": "5a049c385dc55f5b8d17410241f442ccc7af3d8e6810c305666c9f67de34535a"
     },
     "en": {
       "language": "en",
@@ -34,9 +34,10 @@
       "intent": "Sales operations wants a reproducible eligibility test, not a quotation template.",
       "primaryKeyword": "overlapping price list dates",
       "canonical": "https://golemworkers.com/articles/overlapping-price-list-dates-sales-quote",
-      "bodySha256": "d5b9fac24a4a86bc4b62bccc740e7920332901a1e6127a11025d6b48f4e4d21c"
+      "bodySha256": "447353de2e414315689ce1066fc9776d276654f9799defd80fef530d47efe638"
     }
   },
   "translationGroup": "kz-b2b-price-overlap-20261212",
-  "status": "editorial draft; proposed canonical URLs, not published"
+  "status": "published",
+  "publicationDateAlmaty": "2026-12-13"
 }
