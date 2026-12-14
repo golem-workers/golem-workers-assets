@@ -1,0 +1,6 @@
+﻿Case,Activity,Start,End,Owner,Evidence
+Q-17,Prepare question,09:00,09:10,Sales rep,Request and question
+Q-17,Await pack size,09:10,10:40,Buyer,Question and usable reply
+Q-17,Fill company details,09:20,09:35,Sales rep,Work log
+Q-17,Check and send,10:40,11:00,Sales rep,Calculation and sent email
+,,,,,
