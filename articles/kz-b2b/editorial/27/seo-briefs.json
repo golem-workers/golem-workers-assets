@@ -1,0 +1,66 @@
+{
+  "key": "kz-b2b-issue-42:2026-12-14:27",
+  "date": "2026-12-14",
+  "topicNumber": "27",
+  "translationGroup": "kz-b2b-quote-timing-20261214",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "title": "Время подготовки КП: сколько работали, сколько ждали?",
+      "h1": "Время подготовки КП: сколько работали, сколько ждали?",
+      "description": "Как разделить работу менеджера и ожидание покупателя: учебная заявка на 120 минут, лист хронометража и два способа проверить эффект изменения.",
+      "slug": "vremya-podgotovki-kp-rabota-i-ozhidanie",
+      "canonical": "https://golemworkers.com/articles/vremya-podgotovki-kp-rabota-i-ozhidanie",
+      "primaryKeyword": "время подготовки КП",
+      "intent": "Руководитель продаж проверяет, задерживает ли предложение подготовка текста или уточнение заказа.",
+      "searchEvidence": "RU: «время подготовки КП», «сколько времени менеджер тратит на КП». Намерение — разбор задержки конкретной заявки; не образец КП. Выдача по уточнениям была нерелевантна, географической частотности нет.",
+      "bodySha256": "df8ef60f0702ed623cde4abbf6b86c1855b47143c6db9fc5fe6e4e18e01c1a20",
+      "secondaryKeywords": [
+        "хронометраж подготовки КП",
+        "ожидание ответа покупателя"
+      ],
+      "longTail": "Сколько времени занимает работа, пока покупатель уточняет упаковку?",
+      "excluded": "образец КП, норматив ответа, тариф",
+      "regionalVolume": null
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "title": "Коммерциялық ұсыныс дайындауға қанша уақыт кетеді?",
+      "h1": "Коммерциялық ұсыныс дайындауға қанша уақыт кетеді?",
+      "description": "Сату менеджерінің еңбегі мен сатып алушының күту уақытын ажыратыңыз. 120 минуттық оқу мысалы, уақыт есебінің парағы және екі салыстыру.",
+      "slug": "kommerciyalyq-usynys-daiyndau-uakyty",
+      "canonical": "https://golemworkers.com/articles/kommerciyalyq-usynys-daiyndau-uakyty",
+      "primaryKeyword": "коммерциялық ұсыныс дайындау",
+      "intent": "Сату жетекшісі ұсынысты жіберуге қай қадам кедергі болғанын анықтағысы келеді.",
+      "searchEvidence": "KK: «коммерциялық ұсыныс дайындауға қанша уақыт кетеді», «сатып алушының күту уақыты». Поиск по коммерциялық ұсыныс/дайындау показал в основном объяснения документа и страницы RFQ Казахстана; здесь задача не написать предложение, а измерить процесс.",
+      "bodySha256": "745124dd257b7ac6106bfbe39f0fc7f50c70e4891e5052d4aa04ff21f68e0ad2",
+      "secondaryKeywords": [
+        "ұсыныс дайындау мерзімі",
+        "сатып алушының жауабын күту"
+      ],
+      "longTail": "Жауап күткенде атқарылған жұмысты қалай есептейміз?",
+      "excluded": "дайын ұсыныс үлгісі, міндетті жауап мерзімі",
+      "regionalVolume": null
+    },
+    "en": {
+      "language": "en",
+      "title": "Quote turnaround time: what was the buyer waiting for?",
+      "h1": "Quote turnaround time: what was the buyer waiting for?",
+      "description": "Measure the buyer’s wait separately from the rep’s work. A two-hour quote, a reusable timing sheet and two counterfactuals show what changes dispatch time.",
+      "slug": "quote-turnaround-time-work-versus-wait",
+      "canonical": "https://golemworkers.com/articles/quote-turnaround-time-work-versus-wait",
+      "primaryKeyword": "quote turnaround time",
+      "intent": "Sales operations wants to identify the dependency delaying dispatch, not to write a faster email.",
+      "searchEvidence": "EN: “quote turnaround time”, “sales quote processing time versus waiting”. Restricting the query to Kazakhstan gave general country results; generic quote queries mixed dictionaries and quotations. The selection reflects the sales-operations question, not demonstrated regional volume.",
+      "bodySha256": "bfab339a83b7a6ae32d23a96f9e7435c37d299ac3e99f68be92c52b7a7dee103",
+      "secondaryKeywords": [
+        "sales quote lead time",
+        "quote processing time versus waiting"
+      ],
+      "longTail": "Does faster draft preparation bring dispatch forward when pack size is unknown?",
+      "excluded": "quote template, statutory deadline, CPQ software pricing",
+      "regionalVolume": null
+    }
+  },
+  "status": "review"
+}
