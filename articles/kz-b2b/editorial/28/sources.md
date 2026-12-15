@@ -1,0 +1,4 @@
+# Sources and scope · 15 December 2026
+- [FinOps Framework: Allocation](https://www.finops.org/framework/capabilities/allocation/) — separates direct attribution, shared-cost strategy and unallocated costs. Usage and ownership metadata can supply an allocation basis; the source does not prescribe our example’s ratio.
+- [FinOps Framework: Unit Economics](https://www.finops.org/framework/capabilities/unit-economics/) — connects technology spend to a meaningful business outcome, not only to units of service consumption.
+- Original synthetic exercise: two departments, KZT, one billing month. The CSVs are localized versions of the same ledger. Run `python3 replay.py` in the same folder as a downloaded CSV to check its numbers. Not accounting or tax advice, real pricing, a deployment, savings or ROI.

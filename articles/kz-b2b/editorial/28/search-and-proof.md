@@ -1,0 +1,3 @@
+RU: запросы про «распределение общих затрат» дают управленческий учёт по подразделениям; намерение здесь — сверить реальный тип ежемесячного счёта, а не выбрать тариф ИИ. Частотность по РК не подтверждена.
+KK: «ортақ шығындарды бөлу» встречается в материалах о центрах затрат, но также в приложениях для бытовых счетов. «Бір қабылданған құжат» уточняет деловую задачу; объём запросов по РК неизвестен.
+EN: generic Kazakhstan AI searches and a refined query were noisy. We selected the operational question “cost per accepted document” from the issue brief, against the FinOps allocation and unit economics terminology; no local volume, rank or keyword difficulty is claimed.

@@ -1,0 +1,3 @@
+reserve 98000 52000 1089 1733
+requests 90000 60000 1000 2000
+Control: 150000 KZT; 120 accepted; 1250 KZT per accepted document; no output = undefined.
