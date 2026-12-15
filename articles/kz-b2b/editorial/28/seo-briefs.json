@@ -1,0 +1,60 @@
+{
+  "key": "kz-b2b-issue-42:2026-12-15:28",
+  "date": "2026-12-15",
+  "topicNumber": "28",
+  "translationGroup": "kz-b2b-shared-cost-20261215",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "title": "Общие расходы на ИИ: сколько стоит один принятый документ?",
+      "h1": "Общие расходы на ИИ: сколько стоит один принятый документ?",
+      "description": "Как распределить общие расходы на ИИ между продажами и закупками: один учебный счёт в тенге, две базы распределения и лист сверки по принятым документам.",
+      "slug": "obshchie-rashody-na-ii-stoimost-prinyatogo-dokumenta",
+      "canonical": "https://golemworkers.com/articles/obshchie-rashody-na-ii-stoimost-prinyatogo-dokumenta",
+      "primaryKeyword": "общие расходы на ИИ",
+      "intent": "Финансовый руководитель выбирает базу распределения общего счёта между отделами.",
+      "searchEvidence": "RU: запросы про «распределение общих затрат» дают управленческий учёт по подразделениям; намерение здесь — сверить реальный тип ежемесячного счёта, а не выбрать тариф ИИ. Частотность по РК не подтверждена.",
+      "bodySha256": "c11e0b7f6ba8a8b9f635adb8e0af4511b7ed88dd47a8c6334c011431a523405f",
+      "secondaryKeywords": [
+        "распределение общих затрат",
+        "стоимость принятого документа"
+      ],
+      "regionalVolume": null
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "title": "Ортақ шығынды бөлгенде бір қабылданған құжат қанша тұрады?",
+      "h1": "Ортақ шығынды бөлгенде бір қабылданған құжат қанша тұрады?",
+      "description": "Ортақ шығынды сату мен сатып алу бөлімдері арасында қалай бөлуге болады? Теңгедегі бір шот, екі есептеу тәсілі және қабылданған құжаттарды салыстыру парағы.",
+      "slug": "ortaq-shygyndy-bolu-bir-quzhat-quny",
+      "canonical": "https://golemworkers.com/articles/ortaq-shygyndy-bolu-bir-quzhat-quny",
+      "primaryKeyword": "ортақ шығынды",
+      "intent": "Қаржы басшысы ортақ шотты бөлімдерге бөліп, қабылданған бір құжаттың құнын анықтайды.",
+      "searchEvidence": "KK: «ортақ шығындарды бөлу» встречается в материалах о центрах затрат, но также в приложениях для бытовых счетов. «Бір қабылданған құжат» уточняет деловую задачу; объём запросов по РК неизвестен.",
+      "bodySha256": "235139d967299b73a59e1657e4ceecc1b6ffd522e76e509c0b63726021f35de8",
+      "secondaryKeywords": [
+        "ортақ шығындарды бөлу",
+        "қабылданған құжаттың құны"
+      ],
+      "regionalVolume": null
+    },
+    "en": {
+      "language": "en",
+      "title": "Cost per accepted document: split the bill, not the retries",
+      "h1": "Cost per accepted document: split the bill, not the retries",
+      "description": "Find the cost per accepted document from one shared AI bill in KZT. Compare two allocation rules, reconcile the departments and download the worksheet.",
+      "slug": "shared-ai-cost-per-accepted-document",
+      "canonical": "https://golemworkers.com/articles/shared-ai-cost-per-accepted-document",
+      "primaryKeyword": "cost per accepted document",
+      "intent": "A Kazakhstan finance lead wants to allocate a shared AI bill without mistaking retries for completed outputs.",
+      "searchEvidence": "EN: generic Kazakhstan AI searches and a refined query were noisy. We selected the operational question “cost per accepted document” from the issue brief, against the FinOps allocation and unit economics terminology; no local volume, rank or keyword difficulty is claimed.",
+      "bodySha256": "e1f07ca425eff80f1949447ef8ced1a1be27bca8fc6c24dd0230cafe4f950c75",
+      "secondaryKeywords": [
+        "shared AI cost allocation",
+        "departmental chargeback in KZT"
+      ],
+      "regionalVolume": null
+    }
+  },
+  "status": "review"
+}
