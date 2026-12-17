@@ -1,0 +1,3 @@
+RU: «тайм-аут при создании заявки», «заявка отправлена дважды». Казахстанская выдача по широкому «статус заявки» шумная; уточнение «при создании» отличает операционную задачу от поиска госуслуги. Search volume unknown.
+KK: «өтінім жібергенде жауап келмеді», «өтінім мәртебесін тексеру». Іздеу нәтижелерінде өтінімге қатысты мекеме беттері бар; қойма контекстін кіріспеде нақтылаймыз. Жиілік өлшенбеді.
+EN: “order request timed out”, “warehouse retry after no confirmation”. Kazakhstan-qualified searches mixed generic results with public-service intent; use “dispatch” and “order” to identify the business audience. No traffic estimate.

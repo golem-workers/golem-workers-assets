@@ -1,0 +1,3 @@
+- [RFC 9110, section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2): automatic retry requires knowledge of semantics or of non-application. HTTP semantics, not an SLA.
+- [AWS Builders’ Library](https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/): caller-supplied request identifiers distinguish intent; identical parameters can represent separate requests.
+- [Stripe API](https://docs.stripe.com/api/idempotent_requests): an example of a specific receiver’s key, retention and parameter contract, not evidence about a Kazakhstan company.

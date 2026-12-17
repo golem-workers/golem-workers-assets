@@ -1,0 +1,5 @@
+﻿Request,Where and when checked,Owner,Next contact,Evidence at the warehouse,Decision,Hand over
+A-17,,,,One exact match,Link it to the request; do not resend,Receiving record ID
+A-17,,,,No match in a delayed view,Hold the retry; ask the warehouse,"Source checked, time and owner"
+A-17,,,,Receiver confirms no record exists,Check retry rules and authorize one attempt,Who confirmed absence and on what evidence
+A-17,,,,Two records or a different quantity,Stop processing and refer to the process owner,Both references and discrepancies; no automatic deletion

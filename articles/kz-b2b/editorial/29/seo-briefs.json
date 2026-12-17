@@ -1,0 +1,45 @@
+{
+  "key": "kz-b2b-issue-42:2026-12-17:29",
+  "date": "2026-12-17",
+  "topicNumber": "29",
+  "translationGroup": "kz-b2b-dispatch-timeout-20261217",
+  "languages": {
+    "ru": {
+      "language": "ru-KZ",
+      "title": "Тайм-аут при создании заявки: как проверить, нужен ли повтор",
+      "h1": "Тайм-аут при создании заявки: как проверить, нужен ли повтор",
+      "description": "Тайм-аут при создании заявки не доказывает, что заказ потерян. Карточка дежурного: где искать запись, что сверить и когда не отправлять снова.",
+      "slug": "taim-aut-pri-sozdanii-zayavki-proverka",
+      "canonical": "https://golemworkers.com/articles/taim-aut-pri-sozdanii-zayavki-proverka",
+      "primaryKeyword": "тайм-аут при создании заявки",
+      "intent": "Казахстанский руководитель смены решает, нужно ли повторять заказ после потери ответа.",
+      "searchEvidence": "RU: «тайм-аут при создании заявки», «заявка отправлена дважды». Казахстанская выдача по широкому «статус заявки» шумная; уточнение «при создании» отличает операционную задачу от поиска госуслуги. Search volume unknown.",
+      "regionalVolume": null
+    },
+    "kk": {
+      "language": "kk-KZ",
+      "title": "Өтінім жібергенде жауап келмеді: қайта жіберу керек пе?",
+      "h1": "Өтінім жібергенде жауап келмеді: қайта жіберу керек пе?",
+      "description": "Өтінім жібергенде жауап келмеді. Қойма журналынан не іздеу керек, қайта жіберуді кім тоқтатады? Кезекшіге арналған шешім карточкасы.",
+      "slug": "otinim-zhauaby-kelmedi-qaita-zhiberu",
+      "canonical": "https://golemworkers.com/articles/otinim-zhauaby-kelmedi-qaita-zhiberu",
+      "primaryKeyword": "өтінім жібергенде жауап келмеді",
+      "intent": "Қазақстандағы кезекші өтінімнің тіркелгенін тексеріп, қайталау жөнінде шешім қабылдайды.",
+      "searchEvidence": "KK: «өтінім жібергенде жауап келмеді», «өтінім мәртебесін тексеру». Іздеу нәтижелерінде өтінімге қатысты мекеме беттері бар; қойма контекстін кіріспеде нақтылаймыз. Жиілік өлшенбеді.",
+      "regionalVolume": null
+    },
+    "en": {
+      "language": "en",
+      "title": "The order request timed out. Should dispatch send it again?",
+      "h1": "The order request timed out. Should dispatch send it again?",
+      "description": "Your order request timed out. Use the dispatch shift card to check the warehouse register, distinguish a missing reply from a missing order and avoid a duplicate.",
+      "slug": "order-request-timed-out-check-before-retry",
+      "canonical": "https://golemworkers.com/articles/order-request-timed-out-check-before-retry",
+      "primaryKeyword": "order request timed out",
+      "intent": "A Kazakhstan dispatch lead decides whether to retry a warehouse request after a timeout.",
+      "searchEvidence": "EN: “order request timed out”, “warehouse retry after no confirmation”. Kazakhstan-qualified searches mixed generic results with public-service intent; use “dispatch” and “order” to identify the business audience. No traffic estimate.",
+      "regionalVolume": null
+    }
+  },
+  "status": "review"
+}
