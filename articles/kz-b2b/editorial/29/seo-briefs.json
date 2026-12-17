@@ -14,7 +14,8 @@
       "primaryKeyword": "тайм-аут при создании заявки",
       "intent": "Казахстанский руководитель смены решает, нужно ли повторять заказ после потери ответа.",
       "searchEvidence": "RU: «тайм-аут при создании заявки», «заявка отправлена дважды». Казахстанская выдача по широкому «статус заявки» шумная; уточнение «при создании» отличает операционную задачу от поиска госуслуги. Search volume unknown.",
-      "regionalVolume": null
+      "regionalVolume": null,
+      "bodySha256": "3b43ab659267d9209ce44dd64d19676cb476971be51e012945cc3bfe468668c2"
     },
     "kk": {
       "language": "kk-KZ",
@@ -26,7 +27,8 @@
       "primaryKeyword": "өтінім жібергенде жауап келмеді",
       "intent": "Қазақстандағы кезекші өтінімнің тіркелгенін тексеріп, қайталау жөнінде шешім қабылдайды.",
       "searchEvidence": "KK: «өтінім жібергенде жауап келмеді», «өтінім мәртебесін тексеру». Іздеу нәтижелерінде өтінімге қатысты мекеме беттері бар; қойма контекстін кіріспеде нақтылаймыз. Жиілік өлшенбеді.",
-      "regionalVolume": null
+      "regionalVolume": null,
+      "bodySha256": "a710db6f761485f198e00199ef76e8ffd06b007113446f367ca568ed9275ab00"
     },
     "en": {
       "language": "en",
@@ -38,8 +40,9 @@
       "primaryKeyword": "order request timed out",
       "intent": "A Kazakhstan dispatch lead decides whether to retry a warehouse request after a timeout.",
       "searchEvidence": "EN: “order request timed out”, “warehouse retry after no confirmation”. Kazakhstan-qualified searches mixed generic results with public-service intent; use “dispatch” and “order” to identify the business audience. No traffic estimate.",
-      "regionalVolume": null
+      "regionalVolume": null,
+      "bodySha256": "348c060b5d01e4565ac0dd27a92d5bad1deccb9a560c74b90ec1190e837dedab"
     }
   },
-  "status": "review"
+  "status": "published"
 }
